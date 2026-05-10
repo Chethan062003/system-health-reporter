@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>System Health Report</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            margin: 30px;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        pre {
+            background: #f4f4f4;
+            padding: 10px;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        td, th {
+            border: 1px solid black;
+            padding: 8px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>System Health Report</h1>
+
+    <p>
+        Generated At: {{ generated_at }}
+    </p>
+
+    <h2>CPU Information</h2>
+
+    <pre>{{ cpu }}</pre>
+
+    <h2>Memory Information</h2>
+
+    <pre>{{ memory }}</pre>
+
+    <h2>Disk Information</h2>
+
+    <pre>{{ disk }}</pre>
+
+    <h2>Running Processes</h2>
+
+    <table>
+
+        <tr>
+            <th>Process</th>
+        </tr>
+
+        {% for process in processes %}
+
+        <tr>
+            <td>{{ process }}</td>
+        </tr>
+
+        {% endfor %}
+
+    </table>
+
+</body>
+
+</html>
