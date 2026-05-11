@@ -12,7 +12,17 @@ CLI tool that generates system diagnostics reports.
 - Rotating log files
 - Graceful fallback handling
 
-## Installation
+## Installation and run
 
 ```bash
+
+venv\\Scripts\\activate
+
+
+pip install -r requirements.txt
+
 pip install -e .
+
+system-health-report
+
+open reports/system_report.html
